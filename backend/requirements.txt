@@ -1,0 +1,25 @@
+# FastAPI Backend
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.19
+websockets==14.1
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# ASR - Speech Recognition
+faster-whisper==1.1.0
+
+# Translation - LLM
+openai==1.58.1
+google-generativeai==0.8.4
+httpx==0.28.1
+
+# TTS
+edge-tts==6.1.18
+
+# Video Processing
+yt-dlp==2024.12.23
+
+# Utilities
+aiofiles==24.1.0
+python-dotenv==1.0.1
